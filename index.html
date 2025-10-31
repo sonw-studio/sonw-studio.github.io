@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SONW Store — Quality Mobile Apps</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{
+      --soft-orange: #FFE8D6; /* very light warm orange background */
+      --accent-orange: #FF9F43; /* button / accent */
+      --muted-text: #6b5e52;
+    }
+    body{
+      background: linear-gradient(180deg,var(--soft-orange), #fff);
+      color: var(--muted-text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:3rem 1rem;
+    }
+    .card {
+      background: rgba(255,255,255,0.9);
+      border: none;
+      border-radius: 1rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      max-width:900px;
+      width:100%;
+    }
+    .brand {
+      color: var(--accent-orange);
+      font-weight:700;
+    }
+    .lead-paragraph{
+      font-size:1.05rem;
+      line-height:1.6;
+    }
+    .btn-accent{
+      background: var(--accent-orange);
+      border-color: var(--accent-orange);
+      color: #fff;
+    }
+    .btn-accent:focus, .btn-accent:hover{
+      filter:brightness(0.95);
+      color:#fff;
+    }
+    .info-row .col {
+      padding: 1rem 0.5rem;
+    }
+    footer small{ color: #8a7f73; }
+  </style>
+</head>
+<body>
+  <div class="card p-4 p-md-5">
+    <div class="row g-4 align-items-center">
+      <div class="col-12 text-center">
+        <h1 class="mb-3">Welcome to <span class="brand">SONW</span> — Quality App Store</h1>
+        <p class="lead-paragraph mb-4 mx-auto" style="max-width:760px;">
+          SONW creates high-quality mobile apps that millions of users enjoy. Our apps combine modern technologies and thoughtful design to deliver smooth, reliable experiences. We focus on performance, accessibility, and meaningful features that make everyday tasks easier. Explore our collection to find tools and entertainment apps built with care.
+        </p>
+      </div>
+
+      <div class="col-12">
+        <div class="row text-center info-row">
+          <div class="col-md-4 d-flex flex-column align-items-center justify-content-center">
+            <p class="mb-2"><strong>Visit our Google Play</strong></p>
+            <a class="btn btn-accent" href="https://play.google.com/store/apps/developer?id=SONW" target="_blank" rel="noopener">Google Play Store</a>
+          </div>
+
+          <div class="col-md-4 d-flex flex-column align-items-center justify-content-center">
+            <p class="mb-2"><strong>Privacy & Policy</strong></p>
+            <a class="btn btn-outline-secondary" href="https://sites.google.com/view/sonw-privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>
+          </div>
+
+          <div class="col-md-4 d-flex flex-column align-items-center justify-content-center">
+            <p class="mb-2"><strong>Contact</strong></p>
+            <a class="btn btn-outline-secondary" href="mailto:tardiehodorrla8@outlook.com.au">Email: tardiehodorrla8@outlook.com.au</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 text-center mt-3">
+        <footer><small>© <span id="year"></span> SONW — Built with care.</small></footer>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
